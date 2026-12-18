@@ -166,7 +166,7 @@ jobs:
         run: |
           TAG_VERSION=${GITHUB_REF_NAME#v}
           if [ "$TAG_VERSION" = "$GITHUB_REF_NAME" ]; then
-            echo "Tag must start with 'v' (e.g. v2.0.0+mc26.3.x). Got: ${GITHUB_REF_NAME}"
+            echo "Tag must start with 'v' (e.g. v2.0.0+mc26.4.x). Got: ${GITHUB_REF_NAME}"
             exit 1
           fi
           if [ "$MOD_VERSION" != "$TAG_VERSION" ]; then

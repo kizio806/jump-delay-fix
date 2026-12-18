@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2.0.0+mc26.4.x
+
+### Added
+- **Minecraft 26.4 & 26.4.1 Support (MAIN)**: Added full support for Minecraft `26.4` and `26.4.1` on `main` (`2.0.0+mc26.4.x`), with `26.4.1` as the primary compile target and `support/26.3.x` preserved as a maintenance support branch for Minecraft `26.3`.
+
+### Changed
+- **Screen Rendering Signature Adaptation**: Updated `SettingsScreen.extractRenderState` and `extractBackground` calls to match Minecraft 26.4's simplified `GuiGraphicsExtractor` signature.
+- **Toolchain & Loader Updates**: Updated Fabric Loom (`1.20.2`), Fabric Loader (`0.20.1`), Fabric API (`0.169.4+26.4` / `0.170.0+26.4.1`), ModMenu (`22.0.0-rc.2`), NeoForge ModDevGradle (`2.0.151`), and NeoForge (`26.4.1.0-beta` / `26.4.0.34-beta`).
+
+### Compatibility
+- Minecraft: 26.4, 26.4.1 (`>=26.4 <26.5` / `[26.4,26.5)`)
+- Fabric: Loader 0.20.1+ / Fabric API 0.169.4+26.4+
+- NeoForge: 26.4.0.34-beta+ / 26.4.1.0-beta+
+- Java: 25
+
 ## 2.0.0+mc26.3.x
 
 ### Changed

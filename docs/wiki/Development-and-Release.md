@@ -34,7 +34,8 @@ We maintain dedicated long-term branches corresponding to distinct Minecraft API
 
 | Branch | Minecraft Line | Mod Version | Java Baseline | Key Dependency Targets |
 | :--- | :--- | :---: | :---: | :--- |
-| **`main`** | **26.3** | `2.0.0` | **Java 25** | Fabric Loader 0.18.4+, NeoForge 26.3.0.1-beta+ |
+| **`main`** | **26.4.x (26.4–26.4.1)** | `2.0.0` | **Java 25** | Fabric Loader 0.20.1+, NeoForge 26.4.0.34-beta+ / 26.4.1.0-beta+ |
+| **`support/26.3.x`** | **26.3** | `2.0.0` | **Java 25** | Fabric Loader 0.18.4+, NeoForge 26.3.0.1-beta+ |
 | **`support/26.2.x`** | **26.2** | `2.0.0` | **Java 25** | Fabric API 0.159.0+, NeoForge 26.2.0.79+ |
 | **`support/26.1.x`** | **26.1.x** | `2.0.0` | **Java 25** | Fabric API 0.155.2+, NeoForge 26.1.2.103+ |
 | **`support/1.21.9-1.21.11`** | **1.21.9–1.21.11** | `2.0.0` | **Java 21** | Fabric API 0.134.1+, NeoForge 21.9.16 – 21.11.48 |

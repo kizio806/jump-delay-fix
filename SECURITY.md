@@ -6,7 +6,8 @@ Security fixes and advisories are actively provided across all maintained suppor
 
 | Minecraft Line | Git Branch | Security Support Status |
 |---|---|---|
-| **Minecraft 26.3** | `main` | ✅ Actively supported |
+| **Minecraft 26.4 (26.4–26.4.1)** | `main` | ✅ Actively supported |
+| **Minecraft 26.3** | `support/26.3.x` | ✅ Actively supported |
 | **Minecraft 26.2** | `support/26.2.x` | ✅ Actively supported |
 | **Minecraft 26.1** | `support/26.1.x` | ✅ Actively supported |
 | **Minecraft 1.21.9–1.21.11** | `support/1.21.9-1.21.11` | ✅ Actively supported |

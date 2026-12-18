@@ -311,6 +311,10 @@ resolve_known_version_defaults() {
       [ -z "$FABRIC_API" ] && FABRIC_API="0.160.6+26.3"
       [ -z "$NEOFORGE" ] && NEOFORGE="26.3.0.1-beta"
       ;;
+    26.4|26.4.1)
+      [ -z "$FABRIC_API" ] && FABRIC_API="0.169.4+26.4"
+      [ -z "$NEOFORGE" ] && NEOFORGE="26.4.1.0-beta"
+      ;;
   esac
 }
 
