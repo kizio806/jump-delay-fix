@@ -68,7 +68,8 @@ Jump Delay Fix is safe and transparent for multiplayer:
 
 | Release Line | Mod Version | Supported Minecraft Versions | Mod Loaders | Java Baseline |
 | :--- | :---: | :--- | :--- | :---: |
-| **26.3** | `1.4.2` | **26.3** | Fabric 0.18.4+ / NeoForge 26.3.0.1-beta+ | Java 25 |
+| **26.4** *(MAIN)* | `2.0.0+mc26.4.x` | **26.4**, **26.4.1** | Fabric 0.20.1+ / NeoForge 26.4.0.34-beta+, 26.4.1.0-beta+ | Java 25 |
+| **26.3** *(SUPPORT)* | `2.0.0+mc26.3.x` | **26.3** | Fabric 0.18.4+ / NeoForge 26.3.0.1-beta+ | Java 25 |
 | **26.2** | `1.3.2` | **26.2** | Fabric 0.18.4+ / NeoForge 26.2.0.79+ | Java 25 |
 | **26.1** | `1.2.2` | **26.1**, **26.1.1**, **26.1.2** | Fabric 0.18.4+ / NeoForge 26.1.2.103+ | Java 25 |
 | **1.21** | `1.1.2` | **1.21.9**, **1.21.10**, **1.21.11** | Fabric 0.18.4+ / NeoForge 21.9.16+, 21.10.64+, 21.11.48+ | Java 21 |

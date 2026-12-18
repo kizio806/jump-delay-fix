@@ -15,7 +15,8 @@ MAJOR.MINOR.PATCH+mc<MINECRAFT_RANGE>
 ```
 
 Examples:
-- `2.0.0+mc26.3.x` (active on `main`)
+- `2.0.0+mc26.4.x` (active on `main`)
+- `2.0.0+mc26.3.x` (active on `support/26.3.x`)
 - `2.0.0+mc26.2.x` (active on `support/26.2.x`)
 - `2.0.0+mc26.1.x` (active on `support/26.1.x`)
 - `2.0.0+mc1.21.9-1.21.11` (active on `support/1.21.9-1.21.11`)
@@ -41,7 +42,8 @@ The defining principle of this versioning architecture is **global base version 
 > **Every active support branch must use the exact same base project version.**
 
 ```text
-main:                    2.0.0+mc26.3.x
+main:                    2.0.0+mc26.4.x
+support/26.3.x:          2.0.0+mc26.3.x
 support/26.2.x:          2.0.0+mc26.2.x
 support/26.1.x:          2.0.0+mc26.1.x
 support/1.21.9-1.21.11:  2.0.0+mc1.21.9-1.21.11
@@ -67,7 +69,8 @@ The repository maintains dedicated long-term branches corresponding to distinct 
 
 | Branch | Minecraft Line | Status | Maintenance Policy |
 | :--- | :--- | :--- | :--- |
-| `main` | Minecraft 26.3.x (26.3+) | **Active (Primary)** | Receives all new features, core architecture updates, and fixes. |
+| `main` | Minecraft 26.4.x (26.4–26.4.1) | **Active (Primary)** | Receives all new features, core architecture updates, and fixes. |
+| `support/26.3.x` | Minecraft 26.3.x | **Active Support** | Synchronized features, backported bug fixes, and security updates. |
 | `support/26.2.x` | Minecraft 26.2.x | **Active Support** | Synchronized features, backported bug fixes, and security updates. |
 | `support/26.1.x` | Minecraft 26.1.x (26.1–26.1.2) | **Active Support** | Synchronized features, backported bug fixes, and security updates. |
 | `support/1.21.9-1.21.11` | Minecraft 1.21.9–1.21.11 | **Active Support** | Synchronized features, backported bug fixes, and security updates. |

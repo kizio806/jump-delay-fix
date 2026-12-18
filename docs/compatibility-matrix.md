@@ -2,7 +2,7 @@
 
 This document is the **canonical compatibility reference** for the Jump Delay Fix project across all actively maintained branches and supported Minecraft versions.
 
-Last verified: **2026-10-27** | Verification toolchain: Gradle 8.14/9.7/9.8, OpenJDK 21 & 25.
+Last verified: **2026-12-18** | Verification toolchain: Gradle 9.9.4, OpenJDK 21 & 25.
 
 ---
 
@@ -10,7 +10,8 @@ Last verified: **2026-10-27** | Verification toolchain: Gradle 8.14/9.7/9.8, Ope
 
 | Branch | Minecraft Line | Mod Version | Default Compile Target | Java Baseline | Artifact Strategy | Status |
 |---|---|---|---|---|---|---|
-| [`main`](https://github.com/kizio806/jump-delay-fix) | **26.3** | `2.0.0` | Minecraft 26.3 | **Java 25** | Single artifact per loader | **Active (Primary)** |
+| [`main`](https://github.com/kizio806/jump-delay-fix) | **26.4.x** (26.4 – 26.4.1) | `2.0.0` | Minecraft 26.4.1 | **Java 25** | Unified line artifact per loader | **MAIN (Primary)** |
+| [`support/26.3.x`](https://github.com/kizio806/jump-delay-fix/tree/support/26.3.x) | **26.3** | `2.0.0` | Minecraft 26.3 | **Java 25** | Single artifact per loader | **SUPPORT (Maintenance)** |
 | [`support/26.2.x`](https://github.com/kizio806/jump-delay-fix/tree/support/26.2.x) | **26.2** | `2.0.0` | Minecraft 26.2 | **Java 25** | Single artifact per loader | **LTS Support** |
 | [`support/26.1.x`](https://github.com/kizio806/jump-delay-fix/tree/support/26.1.x) | **26.1.x** (26.1 – 26.1.2) | `2.0.0` | Minecraft 26.1.2 | **Java 25** | Unified line artifact per loader | **LTS Support** |
 | [`support/1.21.9-1.21.11`](https://github.com/kizio806/jump-delay-fix/tree/support/1.21.9-1.21.11) | **1.21.9 – 1.21.11** | `2.0.0` | Minecraft 1.21.11 | **Java 21** | Unified line artifact per loader | **LTS Support** |
@@ -27,8 +28,12 @@ Every declared combination of Mod Loader and Minecraft version is independently 
 
 | # | Branch | Mod Loader | Minecraft Version | Dependency Versions | Compilation & Tests | Production Artifact | Verification Status |
 |---|---|---|---|---|---|---|---|
-| 1 | `main` | **Fabric** | **26.3** | Fabric API `0.160.6+26.3`<br>Fabric Loader `>=0.18.4` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.3.x-fabric.jar` | **VERIFIED** |
-| 2 | `main` | **NeoForge** | **26.3** | NeoForge `26.3.0.1-beta`<br>Loader `[26.3,26.4)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.3.x-neoforge.jar` | **VERIFIED** |
+| 1 | `main` | **Fabric** | **26.4.1** | Fabric API `0.169.4+26.4` / `0.170.0+26.4.1`<br>Fabric Loader `>=0.20.1` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.4.x-fabric.jar` | **VERIFIED** |
+| 2 | `main` | **Fabric** | **26.4** | Fabric API `0.169.4+26.4`<br>Fabric Loader `>=0.20.1` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.4.x-fabric.jar` | **VERIFIED** |
+| 3 | `main` | **NeoForge** | **26.4.1** | NeoForge `26.4.1.0-beta`<br>Loader `[26,)` / Range `[26.4,26.5)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.4.x-neoforge.jar` | **VERIFIED** |
+| 4 | `main` | **NeoForge** | **26.4** | NeoForge `26.4.0.34-beta`<br>Loader `[26,)` / Range `[26.4,26.5)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.4.x-neoforge.jar` | **VERIFIED** |
+| 5 | `support/26.3.x` | **Fabric** | **26.3** | Fabric API `0.160.6+26.3`<br>Fabric Loader `>=0.18.4` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.3.x-fabric.jar` | **VERIFIED** |
+| 6 | `support/26.3.x` | **NeoForge** | **26.3** | NeoForge `26.3.0.1-beta`<br>Loader `[26.3,26.4)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.3.x-neoforge.jar` | **VERIFIED** |
 | 3 | `support/26.2.x` | **Fabric** | **26.2** | Fabric API `0.159.0+26.2`<br>Fabric Loader `>=0.18.4` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.2.x-fabric.jar` | **VERIFIED** |
 | 4 | `support/26.2.x` | **NeoForge** | **26.2** | NeoForge `26.2.0.79`<br>Loader `[26.2,26.3)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.2.x-neoforge.jar` | **VERIFIED** |
 | 5 | `support/26.1.x` | **Fabric** | **26.1** | Fabric API `0.155.2+26.1.2`<br>Range `>=26.1 <26.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-fabric.jar` | **VERIFIED** |

@@ -29,7 +29,8 @@ Development occurs on `main` and dedicated support branches covering major Minec
 
 | Branch | Minecraft Line | Supported Minecraft Versions | Java Baseline |
 |---|---|---|---|
-| **`main`** | 26.3 | 26.3 | **Java 25** |
+| **`main`** | 26.4 | 26.4, 26.4.1 | **Java 25** |
+| **`support/26.3.x`** | 26.3 | 26.3 | **Java 25** |
 | **`support/26.2.x`** | 26.2 | 26.2 | **Java 25** |
 | **`support/26.1.x`** | 26.1 | 26.1, 26.1.1, 26.1.2 | **Java 25** |
 | **`support/1.21.9-1.21.11`** | 1.21 | 1.21.9, 1.21.10, 1.21.11 | **Java 21** |

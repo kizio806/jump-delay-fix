@@ -38,7 +38,8 @@ Active bugfixes and patch releases are supported across our multi-version branch
 
 | Minecraft Line | Supported Minecraft Versions | Git Branch | Java Baseline |
 |---|---|---|---|
-| **Minecraft 26.3** | 26.3 | [`main`](https://github.com/kizio806/jump-delay-fix) | Java 25 |
+| **Minecraft 26.4** *(MAIN)* | 26.4, 26.4.1 | [`main`](https://github.com/kizio806/jump-delay-fix) | Java 25 |
+| **Minecraft 26.3** *(SUPPORT)* | 26.3 | [`support/26.3.x`](https://github.com/kizio806/jump-delay-fix/tree/support/26.3.x) | Java 25 |
 | **Minecraft 26.2** | 26.2 | [`support/26.2.x`](https://github.com/kizio806/jump-delay-fix/tree/support/26.2.x) | Java 25 |
 | **Minecraft 26.1** | 26.1, 26.1.1, 26.1.2 | [`support/26.1.x`](https://github.com/kizio806/jump-delay-fix/tree/support/26.1.x) | Java 25 |
 | **Minecraft 1.21** | 1.21.9, 1.21.10, 1.21.11 | [`support/1.21.9-1.21.11`](https://github.com/kizio806/jump-delay-fix/tree/support/1.21.9-1.21.11) | Java 21 |

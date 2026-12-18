@@ -76,8 +76,11 @@ case "$BRANCH" in
     support/26.2.x)
         EXPECTED_MC_RANGE="mc26.2.x"
         ;;
-    main)
+    support/26.3.x)
         EXPECTED_MC_RANGE="mc26.3.x"
+        ;;
+    main)
+        EXPECTED_MC_RANGE="mc26.4.x"
         ;;
     *)
         EXPECTED_MC_RANGE=""
