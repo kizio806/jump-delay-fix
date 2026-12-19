@@ -53,7 +53,7 @@ public final class JumpHandler {
 
     public void tick() {
         if (!runtimeState.isStateEnabled() || !input.isPlayerValid()) {
-            resetTransientState();
+            resetInputAndPendingJump();
             return;
         }
 
@@ -193,13 +193,17 @@ public final class JumpHandler {
         jumpLandingTicksLeft = 0;
         jumpStartY = Double.NaN;
     }
-    public void resetTransientState() {
+    public void resetInputAndPendingJump() {
         groundedTicks = 0;
         ticksSinceLastJumpAttempt = 0;
         bufferedJumpTicks = 0;
+        clearPendingJumpResult();
+    }
+
+    public void resetTransientState() {
+        resetInputAndPendingJump();
         adaptivePenaltyTicks = 0;
         successfulJumpStreak = 0;
-        clearPendingJumpResult();
     }
 
     public int getAdaptivePenaltyTicks() {

@@ -37,10 +37,10 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - Zero-allocation `JumpInput` architecture: refactored input abstraction from per-tick functional allocations to direct state query methods, eliminating per-tick garbage collection pressure during the client tick loop.
-- Memory leak prevention: bounded `ServerAdaptiveStats` history with a 256-entry LRU (Least Recently Used) cache, preventing unbounded heap growth across long-running multiplayer sessions.
+- Memory leak prevention: bounded `ServerAdaptiveStats` history with a 128-entry LRU (Least Recently Used) cache, preventing unbounded heap growth across long-running multiplayer sessions.
 - Concurrency hardening: added synchronization guards to profile queries and server adaptive tracking against race conditions during asynchronous network/tick events.
 - Refined jump confirmation heuristics in `JumpHandler`: airborne jumps exceeding the timeout window without detected rollback or lift confirmation are marked inconclusive rather than falsely credited as successful confirmations, preventing skewed server latency statistics and inappropriate adaptive penalties.
-- Reorganized `ConfigManager` package structure to `com.kizio.jumpdelayfix.ConfigManager` in pure Java `:common` with package structure validation.
+- Reorganized `ConfigManager` package structure to `com.kizio.jumpdelayfix.config.ConfigManager` in pure Java `:common` with package structure validation.
 - Completely removed dead and unused GameTest structure files from NeoForge resources.
 - Eliminated all `@SuppressWarnings` annotations across the codebase and migrated keymapping categories to non-deprecated APIs with automated `validateSourceHygiene` enforcement.
 - Strengthened NeoForge loader version ranges to strictly bounded intervals (`[26.3,26.4)`), preventing runtime mismatches against untested future major releases.

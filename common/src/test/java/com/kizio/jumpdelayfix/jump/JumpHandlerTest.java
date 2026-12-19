@@ -458,6 +458,31 @@ class JumpHandlerTest {
         assertEquals(1, handler.getConfirmedJumpCount(), "Jump with NaN start coordinates must resolve safely when airborne");
     }
 
+    @Test
+    void shouldPreserveAdaptivePenaltyAcrossInvalidPlayerStateAndResetOnTransientReset() {
+        input.jumpPressed = true;
+        input.onGround = true;
+        input.playerY = 64.0D;
+
+        // Fire jump and let it reject (no lift for 3 ticks) -> adaptivePenaltyTicks = 1
+        handler.tick();
+        handler.tick();
+        handler.tick();
+        handler.tick();
+        assertEquals(1, handler.getAdaptivePenaltyTicks());
+
+        // Player opens GUI or enters water (isPlayerValid() becomes false)
+        input.playerValid = false;
+        handler.tick();
+        assertEquals(1, handler.getAdaptivePenaltyTicks(),
+                "adaptivePenaltyTicks must be preserved across GUI/water state transitions");
+
+        // Disconnect / server switch / disable triggers resetTransientState()
+        handler.resetTransientState();
+        assertEquals(0, handler.getAdaptivePenaltyTicks(),
+                "adaptivePenaltyTicks must reset on full transient state reset");
+    }
+
     private static final class FakeJumpInput implements JumpInput {
 
         private boolean playerValid = true;
