@@ -34,52 +34,52 @@ Every declared combination of Mod Loader and Minecraft version is independently 
 | 4 | `main` | **NeoForge** | **26.4** | NeoForge `26.4.0.34-beta`<br>Loader `[26,)` / Range `[26.4,26.5)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.4.x-neoforge.jar` | **VERIFIED** |
 | 5 | `support/26.3.x` | **Fabric** | **26.3** | Fabric API `0.160.6+26.3`<br>Fabric Loader `>=0.18.4` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.3.x-fabric.jar` | **VERIFIED** |
 | 6 | `support/26.3.x` | **NeoForge** | **26.3** | NeoForge `26.3.0.1-beta`<br>Loader `[26.3,26.4)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.3.x-neoforge.jar` | **VERIFIED** |
-| 3 | `support/26.2.x` | **Fabric** | **26.2** | Fabric API `0.159.0+26.2`<br>Fabric Loader `>=0.18.4` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.2.x-fabric.jar` | **VERIFIED** |
-| 4 | `support/26.2.x` | **NeoForge** | **26.2** | NeoForge `26.2.0.79`<br>Loader `[26.2,26.3)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.2.x-neoforge.jar` | **VERIFIED** |
-| 5 | `support/26.1.x` | **Fabric** | **26.1** | Fabric API `0.155.2+26.1.2`<br>Range `>=26.1 <26.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-fabric.jar` | **VERIFIED** |
-| 6 | `support/26.1.x` | **Fabric** | **26.1.1** | Fabric API `0.155.2+26.1.2`<br>Range `>=26.1 <26.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-fabric.jar` | **VERIFIED** |
-| 7 | `support/26.1.x` | **Fabric** | **26.1.2** | Fabric API `0.155.2+26.1.2`<br>Range `>=26.1 <26.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-fabric.jar` | **VERIFIED** |
-| 8 | `support/26.1.x` | **NeoForge** | **26.1** | NeoForge `26.1.2.103`<br>Range `[26.1,26.2)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-neoforge.jar` | **VERIFIED** |
-| 9 | `support/26.1.x` | **NeoForge** | **26.1.1** | NeoForge `26.1.2.103`<br>Range `[26.1,26.2)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-neoforge.jar` | **VERIFIED** |
-| 10 | `support/26.1.x` | **NeoForge** | **26.1.2** | NeoForge `26.1.2.103`<br>Range `[26.1,26.2)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-neoforge.jar` | **VERIFIED** |
-| 11 | `support/1.21.9-1.21.11` | **Fabric** | **1.21.9** | Fabric API `>=0.134.1`<br>Range `>=1.21.9 <1.21.12` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-fabric.jar` | **VERIFIED** |
-| 12 | `support/1.21.9-1.21.11` | **Fabric** | **1.21.10** | Fabric API `>=0.134.1`<br>Range `>=1.21.9 <1.21.12` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-fabric.jar` | **VERIFIED** |
-| 13 | `support/1.21.9-1.21.11` | **Fabric** | **1.21.11** | Fabric API `>=0.134.1`<br>Range `>=1.21.9 <1.21.12` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-fabric.jar` | **VERIFIED** |
-| 14 | `support/1.21.9-1.21.11` | **NeoForge** | **1.21.9** | NeoForge `21.9.16+`<br>Range `[21.9,21.12)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-neoforge.jar` | **VERIFIED** |
-| 15 | `support/1.21.9-1.21.11` | **NeoForge** | **1.21.10** | NeoForge `21.10.64+`<br>Range `[21.9,21.12)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-neoforge.jar` | **VERIFIED** |
-| 16 | `support/1.21.9-1.21.11` | **NeoForge** | **1.21.11** | NeoForge `21.11.48+`<br>Range `[21.9,21.12)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-neoforge.jar` | **VERIFIED** |
-| 17 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.0** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
-| 18 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.1** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
-| 19 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.2** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
-| 20 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.3** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
-| 21 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.4** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
-| 22 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.5** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
-| 23 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.6** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
-| 24 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.7** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
-| 25 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.8** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
-| 26 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.0** | NeoForge `21.0.167+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
-| 27 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.1** | NeoForge `21.1.267+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
-| 28 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.2** | NeoForge `21.2.x`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
-| 29 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.3** | NeoForge `21.3.100+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
-| 30 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.4** | NeoForge `21.4.161+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
-| 31 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.5** | NeoForge `21.5.101+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
-| 32 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.6** | NeoForge `21.6.x`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
-| 33 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.7** | NeoForge `21.7.25-beta+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
-| 34 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.8** | NeoForge `21.8.57+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
-| 35 | `support/1.20.5-1.20.6` | **Fabric** | **1.20.5** | Fabric API `>=0.97.7`<br>Range `>=1.20.5 <1.20.7` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.5-1.20.6-fabric.jar` | **VERIFIED** |
-| 36 | `support/1.20.5-1.20.6` | **Fabric** | **1.20.6** | Fabric API `>=0.97.7`<br>Range `>=1.20.5 <1.20.7` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.5-1.20.6-fabric.jar` | **VERIFIED** |
-| 37 | `support/1.20.5-1.20.6` | **NeoForge** | **1.20.5** | NeoForge `20.5.21-beta+`<br>Range `[20.5,20.7)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.5-1.20.6-neoforge.jar` | **VERIFIED** |
-| 38 | `support/1.20.5-1.20.6` | **NeoForge** | **1.20.6** | NeoForge `20.6.144`<br>Range `[20.5,20.7)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.5-1.20.6-neoforge.jar` | **VERIFIED** |
-| 39 | `support/1.20.2-1.20.4` | **Fabric** | **1.20.2** | Fabric API `>=0.91.0`<br>Range `>=1.20.2 <1.20.5` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-fabric.jar` | **VERIFIED** |
-| 40 | `support/1.20.2-1.20.4` | **Fabric** | **1.20.3** | Fabric API `>=0.91.0`<br>Range `>=1.20.2 <1.20.5` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-fabric.jar` | **VERIFIED** |
-| 41 | `support/1.20.2-1.20.4` | **Fabric** | **1.20.4** | Fabric API `>=0.91.0`<br>Range `>=1.20.2 <1.20.5` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-fabric.jar` | **VERIFIED** |
-| 42 | `support/1.20.2-1.20.4` | **NeoForge** | **1.20.2** | NeoForge `20.2.86+`<br>Range `[20.2,20.5)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-neoforge.jar` | **VERIFIED** |
-| 43 | `support/1.20.2-1.20.4` | **NeoForge** | **1.20.3** | NeoForge `20.3.8-beta+`<br>Range `[20.2,20.5)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-neoforge.jar` | **VERIFIED** |
-| 44 | `support/1.20.2-1.20.4` | **NeoForge** | **1.20.4** | NeoForge `20.4.253`<br>Range `[20.2,20.5)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-neoforge.jar` | **VERIFIED** |
-| 45 | `support/1.20.0-1.20.1` | **Fabric** | **1.20.0** | Fabric API `>=0.83.0`<br>Range `>=1.20.0 <1.20.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.0-1.20.1-fabric.jar` | **VERIFIED** |
-| 46 | `support/1.20.0-1.20.1` | **Fabric** | **1.20.1** | Fabric API `>=0.83.0`<br>Range `>=1.20.0 <1.20.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.0-1.20.1-fabric.jar` | **VERIFIED** |
-| 47 | `support/1.20.0-1.20.1` | **NeoForge** | **1.20.0** | NeoForge/Forge `47.x`<br>Range `[47,48)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.0-1.20.1-neoforge.jar` | **VERIFIED** |
-| 48 | `support/1.20.0-1.20.1` | **NeoForge** | **1.20.1** | NeoForge/Forge `47.3.0`<br>Range `[47,48)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.0-1.20.1-neoforge.jar` | **VERIFIED** |
+| 7 | `support/26.2.x` | **Fabric** | **26.2** | Fabric API `0.159.0+26.2`<br>Fabric Loader `>=0.18.4` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.2.x-fabric.jar` | **VERIFIED** |
+| 8 | `support/26.2.x` | **NeoForge** | **26.2** | NeoForge `26.2.0.79`<br>Loader `[26.2,26.3)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.2.x-neoforge.jar` | **VERIFIED** |
+| 9 | `support/26.1.x` | **Fabric** | **26.1** | Fabric API `0.155.2+26.1.2`<br>Range `>=26.1 <26.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-fabric.jar` | **VERIFIED** |
+| 10 | `support/26.1.x` | **Fabric** | **26.1.1** | Fabric API `0.155.2+26.1.2`<br>Range `>=26.1 <26.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-fabric.jar` | **VERIFIED** |
+| 11 | `support/26.1.x` | **Fabric** | **26.1.2** | Fabric API `0.155.2+26.1.2`<br>Range `>=26.1 <26.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-fabric.jar` | **VERIFIED** |
+| 12 | `support/26.1.x` | **NeoForge** | **26.1** | NeoForge `26.1.2.103`<br>Range `[26.1,26.2)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-neoforge.jar` | **VERIFIED** |
+| 13 | `support/26.1.x` | **NeoForge** | **26.1.1** | NeoForge `26.1.2.103`<br>Range `[26.1,26.2)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-neoforge.jar` | **VERIFIED** |
+| 14 | `support/26.1.x` | **NeoForge** | **26.1.2** | NeoForge `26.1.2.103`<br>Range `[26.1,26.2)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc26.1.x-neoforge.jar` | **VERIFIED** |
+| 15 | `support/1.21.9-1.21.11` | **Fabric** | **1.21.9** | Fabric API `>=0.134.1`<br>Range `>=1.21.9 <1.21.12` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-fabric.jar` | **VERIFIED** |
+| 16 | `support/1.21.9-1.21.11` | **Fabric** | **1.21.10** | Fabric API `>=0.134.1`<br>Range `>=1.21.9 <1.21.12` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-fabric.jar` | **VERIFIED** |
+| 17 | `support/1.21.9-1.21.11` | **Fabric** | **1.21.11** | Fabric API `>=0.134.1`<br>Range `>=1.21.9 <1.21.12` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-fabric.jar` | **VERIFIED** |
+| 18 | `support/1.21.9-1.21.11` | **NeoForge** | **1.21.9** | NeoForge `21.9.16+`<br>Range `[21.9,21.12)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-neoforge.jar` | **VERIFIED** |
+| 19 | `support/1.21.9-1.21.11` | **NeoForge** | **1.21.10** | NeoForge `21.10.64+`<br>Range `[21.9,21.12)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-neoforge.jar` | **VERIFIED** |
+| 20 | `support/1.21.9-1.21.11` | **NeoForge** | **1.21.11** | NeoForge `21.11.48+`<br>Range `[21.9,21.12)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.9-1.21.11-neoforge.jar` | **VERIFIED** |
+| 21 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.0** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
+| 22 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.1** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
+| 23 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.2** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
+| 24 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.3** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
+| 25 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.4** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
+| 26 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.5** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
+| 27 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.6** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
+| 28 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.7** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
+| 29 | `support/1.21.0-1.21.8` | **Fabric** | **1.21.8** | Fabric API `>=0.100.8`<br>Range `>=1.21.0 <1.21.9` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-fabric.jar` | **VERIFIED** |
+| 30 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.0** | NeoForge `21.0.167+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
+| 31 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.1** | NeoForge `21.1.267+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
+| 32 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.2** | NeoForge `21.2.x`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
+| 33 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.3** | NeoForge `21.3.100+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
+| 34 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.4** | NeoForge `21.4.161+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
+| 35 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.5** | NeoForge `21.5.101+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
+| 36 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.6** | NeoForge `21.6.x`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
+| 37 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.7** | NeoForge `21.7.25-beta+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
+| 38 | `support/1.21.0-1.21.8` | **NeoForge** | **1.21.8** | NeoForge `21.8.57+`<br>Range `[21.0,21.9)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar` | **VERIFIED** |
+| 39 | `support/1.20.5-1.20.6` | **Fabric** | **1.20.5** | Fabric API `>=0.97.7`<br>Range `>=1.20.5 <1.20.7` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.5-1.20.6-fabric.jar` | **VERIFIED** |
+| 40 | `support/1.20.5-1.20.6` | **Fabric** | **1.20.6** | Fabric API `>=0.97.7`<br>Range `>=1.20.5 <1.20.7` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.5-1.20.6-fabric.jar` | **VERIFIED** |
+| 41 | `support/1.20.5-1.20.6` | **NeoForge** | **1.20.5** | NeoForge `20.5.21-beta+`<br>Range `[20.5,20.7)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.5-1.20.6-neoforge.jar` | **VERIFIED** |
+| 42 | `support/1.20.5-1.20.6` | **NeoForge** | **1.20.6** | NeoForge `20.6.144`<br>Range `[20.5,20.7)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.5-1.20.6-neoforge.jar` | **VERIFIED** |
+| 43 | `support/1.20.2-1.20.4` | **Fabric** | **1.20.2** | Fabric API `>=0.91.0`<br>Range `>=1.20.2 <1.20.5` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-fabric.jar` | **VERIFIED** |
+| 44 | `support/1.20.2-1.20.4` | **Fabric** | **1.20.3** | Fabric API `>=0.91.0`<br>Range `>=1.20.2 <1.20.5` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-fabric.jar` | **VERIFIED** |
+| 45 | `support/1.20.2-1.20.4` | **Fabric** | **1.20.4** | Fabric API `>=0.91.0`<br>Range `>=1.20.2 <1.20.5` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-fabric.jar` | **VERIFIED** |
+| 46 | `support/1.20.2-1.20.4` | **NeoForge** | **1.20.2** | NeoForge `20.2.86+`<br>Range `[20.2,20.5)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-neoforge.jar` | **VERIFIED** |
+| 47 | `support/1.20.2-1.20.4` | **NeoForge** | **1.20.3** | NeoForge `20.3.8-beta+`<br>Range `[20.2,20.5)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-neoforge.jar` | **VERIFIED** |
+| 48 | `support/1.20.2-1.20.4` | **NeoForge** | **1.20.4** | NeoForge `20.4.253`<br>Range `[20.2,20.5)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.2-1.20.4-neoforge.jar` | **VERIFIED** |
+| 49 | `support/1.20.0-1.20.1` | **Fabric** | **1.20.0** | Fabric API `>=0.83.0`<br>Range `>=1.20.0 <1.20.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.0-1.20.1-fabric.jar` | **VERIFIED** |
+| 50 | `support/1.20.0-1.20.1` | **Fabric** | **1.20.1** | Fabric API `>=0.83.0`<br>Range `>=1.20.0 <1.20.2` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.0-1.20.1-fabric.jar` | **VERIFIED** |
+| 51 | `support/1.20.0-1.20.1` | **NeoForge** | **1.20.0** | NeoForge/Forge `47.x`<br>Range `[47,48)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.0-1.20.1-neoforge.jar` | **VERIFIED** |
+| 52 | `support/1.20.0-1.20.1` | **NeoForge** | **1.20.1** | NeoForge/Forge `47.3.0`<br>Range `[47,48)` | PASS (`-Werror`) | `jump-delay-fix-2.0.0-mc1.20.0-1.20.1-neoforge.jar` | **VERIFIED** |
 
 ---
 
